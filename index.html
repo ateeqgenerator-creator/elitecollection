@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WRIST HOUSE</title><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo"><img src="logo.jpg" alt="WRIST HOUSE"></div>
+<div class="header-icons">
+<a id="wa1" class="icon wa"><i class="fab fa-whatsapp"></i></a>
+<a id="tik1" class="icon tik"><i class="fab fa-tiktok"></i></a>
+<a id="call1" class="icon call"><i class="fa-solid fa-phone"></i></a>
+</div>
+</header>
+
+<div class="tabs">
+<span class="active" data-filter="watches">Watches</span>
+<span data-filter="perfumes">Perfumes</span>
+</div>
+
+<div class="banner">
+<div>
+<h1>Premium Watches<br><span>And Perfumes</span></h1>
+<p>Luxury timepieces & designer </p>
+<p>fragrances — curated for you.</p>
+<p>All products are brand new.</p>
+<div class="banner-btn">Shop to Cart</div>
+</div>
+
+</div>
+
+<div class="section">
+<h2>Featured Products</h2>
+<div class="grid" id="productGrid">
+
+<div class="card" data-category="watches">
+<div class="card-img"><img src="watch1.jpg"></div>
+<h3>ROLEX QUARTZ GOLD - Two Tone</h3><div class="desc">Classic, elegant & timeless. Champagne gold dial with diamond markers and two-tone stainless steel chain.</div>
+<div class="price">PKR 2,500</div><button class="buy" onclick="order('ROLEX QUARTZ GOLD - Two Tone- PKR 2,500')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+</div>
+
+<div class="card" data-category="watches">
+<div class="card-img"><img src="watch2.jpg"></div>
+<h3>CASIO QUARTZ - Gold Classic</h3><div class="desc">Classic, elegant & reliable. Gold sunburst dial with two-tone chain and day-date function for daily wear.</div>
+<div class="price">PKR 3,500</div><button class="buy" onclick="order('CASIO QUARTZ - Gold Classic- PKR 3,500')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+</div>
+
+<div class="card" data-category="watches">
+<div class="card-img"><img src="watch3.jpg"></div>
+<h3>ROLEX DATEJUST - Blue Diamond</h3><div class="desc">Luxurious, elegant & premium. Royal blue diamond dial with fluted gold bezel and two-tone jubilee chain.</div>
+<div class="price">PKR 3,500</div><button class="buy" onclick="order('ROLEX DATEJUST - Blue Diamond- PKR 3,500')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+</div>
+
+<div class="card" data-category="watches">
+  <div class="card-img"><img src="watch4.jpg"></div>
+  <h3>ROLEX DATEJUST - Black Diamond</h3><div class="desc">Luxurious, classy & executive. Black diamond-studded dial with silver jubilee chain and date window.
+  </div>
+  <div class="price">PKR 3,500</div><button class="buy" onclick="order('ROLEX DATEJUST - Black Diamond  - PKR 3,500')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+  </div>
+<div class="card" data-category="watches">
+    <div class="card-img"><img src="wadd.jpg"></div>
+    <h3>OMEGA  GREEN DIAL-SILVER</h3><div class="desc">Premium, stylish & iconic sunburst green dial with steel bracelet.
+    </div>
+    <div class="price">PKR 3,500</div><button class="buy" onclick="order('OMEGA GREEN DIAL-SILVER    - PKR 3,500')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+    </div>
+
+<div class="card" data-category="watches">
+    <div class="card-img"><img src="watch20.jpg"></div>
+    <h3>ROLEX Datejust White Dial Silver</h3><div class="desc">Clean, classic & luxurious. White dial with diamond markers, smooth silver bezel and full silver presidential bracelet.
+    </div>
+    <div class="price">PKR 3,500</div><button class="buy" onclick="order('OMEGA GREEN DIAL-SILVER    - PKR 3,500')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+    </div>
+
+<div class="card" data-category="watches">
+    <div class="card-img"><img src="watch23.jpg"></div>
+    <h3>ROLEX Datejust Grey Dial Two-Tone</h3><div class="desc">Elegant, timeless & luxurious. Grey dial with diamond markers, smooth gold bezel and two-tone jubilee bracelet.
+    </div>
+    <div class="price">PKR 3,500</div><button class="buy" onclick="order('OMEGA GREEN DIAL-SILVER    - PKR 3,500')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+    </div>
+
+
+<div class="card" data-category="watches">
+  <div class="card-img"><img src="watch5.jpg"></div>
+  <h3>ROLEX DAY-DATE - Black Arabic</h3><div class="desc">Bold, iconic & powerful. Full black presidential watch with Arabic numerals and day-date display.</div>
+  <div class="price">PKR 4,000</div><button class="buy" onclick="order('ROLEX DAY-DATE - Black Arabic  - 4,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+  </div>
+
+<div class="card" data-category="watches">
+  <div class="card-img"><img src="watch21.jpg"></div>
+  <h3>ROLEX Datejust Red Dial</h3><div class="desc">Royal, bold & luxurious. Red dial with diamond markers, gold fluted bezel and two-tone jubilee bracelet.</div>
+  <div class="price">PKR 4,000</div><button class="buy" onclick="order('ROLEX DAY-DATE - Black Arabic  - 4,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+  </div>
+
+<div class="card" data-category="watches">
+  <div class="card-img"><img src="watch22.jpg"></div>
+  <h3>ROLEX Datejust Blue Dial Black</h3><div class="desc"> Bold, classy & premium. Deep blue dial with diamond markers, black fluted bezel and full black steel chain.</div>
+  <div class="price">PKR 4,000</div><button class="buy" onclick="order('ROLEX DAY-DATE - Black Arabic  - 4,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+  </div>
+
+<div class="card" data-category="watches">
+    <div class="card-img"><img src="watch6.jpg"></div>
+    <h3>RUSTET CHRONOGRAPH - Blue Silver</h3><div class="desc">Sporty, premium & bold. Navy blue chronograph dial with moonphase, tachymeter and silver steel chain.</div>
+    <div class="price">PKR 6,000</div><button class="buy" onclick="order('RUSTET CHRONOGRAPH - Blue Silver    - PKR 6,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+    </div>
+
+<div class="card" data-category="watches">
+      <div class="card-img"><img src="watch7.jpg"></div>
+      <h3>FITRON SAPPHIRE - Black Gold</h3><div class="desc">Elegant, sleek & premium. Black sunburst dial with golden markers, diamond studs and day-date display.</div>
+      <div class="price">PKR 6,000</div><button class="buy" onclick="order('FITRON SAPPHIRE - Black Gold  - 6,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+      </div>
+
+<div class="card" data-category="watches">
+      <div class="card-img"><img src="watch12.jpg"></div>
+      <h3>SKYLINE - Automatic Skeleton</h3><div class="desc">Unique, sporty & premium. Open skeleton dial, red & blue Pepsi bezel and brown croco leather strap.</div>
+      <div class="price">PKR 6,000</div><button class="buy" onclick="order('FITRON SAPPHIRE - Black Gold  - 6,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+      </div>
+
+<div class="card" data-category="watches">
+        <div class="card-img"><img src="watch8.jpg"></div>
+        <h3>ROLEX SKELETON - Gold Silver</h3><div class="desc">Luxury, transparent & mechanical. Open skeleton dial showing gold automatic movement with two-tone chain.</div>
+        <div class="price">PKR 6,500</div><button class="buy" onclick="order('ROLEX SKELETON - Gold Silver  - PKR 6,500')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+        </div>
+
+<div class="card" data-category="watches">
+        <div class="card-img"><img src="watch9.jpg"></div>
+        <h3>TOMMY HILFIGER CHRONOGRAPH - Gold Green</h3><div class="desc">Bold, premium & sporty. Striking green chronograph dial with gold steel chain and date function.</div>
+        <div class="price">PKR 6,500</div><button class="buy" onclick="order('TOMMY HILFIGER CHRONOGRAPH - Gold Green   - PKR 6,500')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+        </div>
+
+<div class="card" data-category="watches">
+        <div class="card-img"><img src="watch13.jpg"></div>
+        <h3>PATEK PHILIPPE - Blue Dial</h3><div class="desc">Luxury, unique & eye-catching. White dial with bold blue numerals, tonneau case and royal blue leather strap.</div>
+        <div class="price">PKR 6,500</div><button class="buy" onclick="order('TOMMY HILFIGER CHRONOGRAPH - Gold Green   - PKR 6,500')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+        </div>
+
+<div class="card" data-category="watches">
+        <div class="card-img"><img src="watch14.jpg"></div>
+        <h3>NAVIFORCE - Silver Black Striped</h3><div class="desc">Bold, modern & premium. Black striped dial, black tachymeter bezel, date display and full silver steel chain.</div>
+        <div class="price">PKR 6,500</div><button class="buy" onclick="order('TOMMY HILFIGER CHRONOGRAPH - Gold Green   - PKR 6,500')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+        </div>
+
+<div class="card" data-category="watches">
+        <div class="card-img"><img src="watch10.jpg"></div>
+        <h3>ROLEX LAND-DWELLER SKELETON - White Gold</h3><div class="desc">Unique, luxurious & eye-catching. White honeycomb dial with open-heart skeleton design and gold fluted bezel.</div>
+        <div class="price">PKR 7,000</div><button class="buy" onclick="order('ROLEX LAND-DWELLER SKELETON - White Gold   - PKR 7,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+        </div>
+
+<div class="card" data-category="watches">
+        <div class="card-img"><img src="watch15.jpg"></div>
+        <h3>NAVIFORCE - Two Tone Blue</h3><div class="desc">Classy, elegant & premium. Deep blue dial with rose gold bezel, date display and two-tone steel bracelet.</div>
+        <div class="price">PKR 7,000</div><button class="buy" onclick="order('ROLEX LAND-DWELLER SKELETON - White Gold   - PKR 7,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+        </div>
+
+<div class="card" data-category="watches">
+        <div class="card-img"><img src="watch16.jpg"></div>
+        <h3>FITRON - Gold Skeleton Automatic</h3><div class="desc">Royal, bold & luxurious. Full gold case with open skeleton dial, octagon bezel and premium gold chain.</div>
+        <div class="price">PKR 7,000</div><button class="buy" onclick="order('ROLEX LAND-DWELLER SKELETON - White Gold   - PKR 7,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+        </div>
+
+<div class="card" data-category="watches">
+        <div class="card-img"><img src="watch17.jpg"></div>
+        <h3>CURREN - Chronograph Black Gold Moon Phase</h3><div class="desc">Classy, luxurious & eye-catching. Black dial with gold Roman numerals, moon-phase display and two-tone steel chain.</div>
+        <div class="price">PKR 7,000</div><button class="buy" onclick="order('ROLEX LAND-DWELLER SKELETON - White Gold   - PKR 7,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+        </div>
+
+<div class="card" data-category="watches">
+        <div class="card-img"><img src="watch18.jpg"></div>
+        <h3>NAVIFORCE - Chronograph Black</h3><div class="desc">Sporty, bold & premium. Black dial with rose gold chronograph, tachymeter bezel and soft black rubber strap.</div>
+        <div class="price">PKR 7,500</div><button class="buy" onclick="order('ROLEX LAND-DWELLER SKELETON - White Gold   - PKR 7,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+        </div>
+
+<div class="card" data-category="watches">
+        <div class="card-img"><img src="watch19.jpg"></div>
+        <h3>NAVIFORCE - Black Rose Gold</h3><div class="desc">Bold, sporty & premium. Black dial with rose gold chronograph, triple sub-dials and full black steel chain.</div>
+        <div class="price">PKR 8,000</div><button class="buy" onclick="order('ROLEX LAND-DWELLER SKELETON - White Gold   - PKR 7,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+        </div>
+
+<div class="card" data-category="watches">
+          <div class="card-img"><img src="watch11.jpg"></div>
+          <h3>FITRON Black GOLD</h3><div class="desc">Classic,elegant & modern Black dial with gold accents.</div>
+          <div class="price">PKR 14,000</div><button class="buy" onclick="order('FITRON Black GOLD  - PKR 14,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+          </div>      
+                    
+<div class="card" data-category="perfumes">
+<div class="card-img"><img src="perfume1.jpg"></div>
+<h3>IMAGINATION LV EDP</h3><div class="desc">Clean, bright & premium. Citrus and white flowers creating a rich, happy, luxurious vibe.</div>
+<div class="price">PKR 2,999</div><button class="buy" onclick="order('IMAGINATION LV EDP - PKR 2,999')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+</div>
+<div class="card" data-category="perfumes">
+<div class="card-img"><img src="perfume2.jpg"></div>
+<h3>BOMBSHELL FOR LADIES</h3><div class="desc"> Sweet, floral & irresistibly feminine. A confident, long-lasting scent that turns heads.</div>
+<div class="price">PKR 2,000</div><button class="buy" onclick="order('BOMBSHELL FOR LADIES - PKR 2,000')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+</div>
+<div class="card" data-category="perfumes">
+<div class="card-img"><img src="perfume3.jpg"></div>
+<h3>ONE MILLION EDP</h3><div class="desc">Bold, spicy & luxurious. Lemon, spice and leather for the man who owns the moment.</div>
+<div class="price">PKR 2,200</div><button class="buy" onclick="order('ONE MILLION EDP - PKR 2,200')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+</div>
+<div class="card" data-category="perfumes">
+<div class="card-img"><img src="perfume4.jpg"></div>
+<h3> SAUVAGE DIOR EDP</h3><div class="desc">Wild, fresh & iconic. A fearless blend of bergamot, lavender & pepper with beast-mode lasting. </div>
+<div class="price">PKR 2,500</div><button class="buy" onclick="order('SAUVAGE DIOR EDP - PKR 2,500')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+</div>
+<div class="card" data-category="perfumes">
+<div class="card-img"><img src="perfume5.jpg"></div>
+<h3>ONE MILLION WANTED</h3><div class="desc">Warm, woody & seductive. A powerful, addictive scent for modern gentlemen.</div>
+<div class="price">PKR 2,100</div><button class="buy" onclick="order('ONE MILLION WANTED - PKR 2,100')"><i class="fa-solid fa-cart-shopping"></i> Order</button>
+</div>
+
+
+</div>
+</div>
+
+<footer>
+<div class="ftop">
+<div><h4>Elite Collection</h4><p style="font-size:12px;line-height:1.6">Your destination for luxury watches & perfumes.</p><p style="font-size:12px;line-height:1.6">You can also check our reviews on socil media platforms.</p></div>
+<div><h3>Developer of this website</h3><ul><li>Ateeq-ur-Rehman</li><li>Son of Mehmood Ahmed</li><li>contact him:03315538788</li><li>From Ghourghushti Hazro Attock Pakistan.</li></ul></div>
+<div><h3>Shop</h3><ul><li>Watches</li><li>Perfumes</li><li>Best Sellers</li><li>New Arrivals</li></ul></div>
+<div><h3>Follow Us</h3><div class="social"><a id="wa2"><i class="fab fa-whatsapp"></i></a><a id="tik2"><i class="fab fa-tiktok"></i></a><a id="call2"><i class="fa-solid fa-phone"></i></a></div></div>
+</div>
+<div class="copy">© 2026 WRIST HOUSE. All rights reserved. | Privacy Policy | Terms of Service</div>
+</footer>
+
+<script>
+// YAHAN APNE LINKS DALO - BAS YE 3 LINE CHANGE KARO
+const WHATSAPP_NUMBER = "923035688989"; // 0 hata ke 92 lagana, jaise 92345XXXXXXX
+const TIKTOK_LINK = "https://tiktok.com/@theelitecollection3";
+const CALL_NUMBER = "03065595956";
+
+// Header + Footer icons ko link dena
+document.getElementById('wa1').href = `https://wa.me/${WHATSAPP_NUMBER}`; document.getElementById('wa2').href = `https://wa.me/${WHATSAPP_NUMBER}`;
+document.getElementById('tik1').href = TIKTOK_LINK; document.getElementById('tik2').href = TIKTOK_LINK;
+document.getElementById('call1').href = `tel:${CALL_NUMBER}`; document.getElementById('call2').href = `tel:${CALL_NUMBER}`;
+['wa1','wa2','tik1','tik2'].forEach(id=>{document.getElementById(id).target="_blank"; document.getElementById(id).setAttribute('rel','noopener')});
+
+// WhatsApp order function
+function order(productName){
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=Hello ELITE COLLECTION, I want to order: ${encodeURIComponent(productName)}`,'_blank');
+}
+
+// WATCHES / PERFUMES FILTER - FINAL LOGIC
+const tabs = document.querySelectorAll('.tabs span');
+const products = document.querySelectorAll('.card');
+function showCategory(cat){
+  products.forEach(p=>{
+    p.style.display = (p.dataset.category === cat) ? 'block' : 'none';
+  });
+}
+showCategory('watches'); // default watches show honge
+tabs.forEach(tab=>{
+  tab.addEventListener('click',()=>{
+    tabs.forEach(t=>t.classList.remove('active'));
+    tab.classList.add('active');
+    showCategory(tab.dataset.filter);
+  });
+});
+</script>
+</body>
+</html>
+
+
+
+
+
